@@ -1,0 +1,7 @@
+risk_id,check,reason
+SR01,needs_signoff,"Residual score 15 is at or above the sign-off threshold of 15, with no sign-off"
+SR11,no_owner,No owner named
+SR16,review_overdue,Review was due 2026-11-20
+SR17,no_mitigation,No mitigation measures recorded
+SR22,residual_above_present,Residual score 10 is higher than present score 8: controls cannot raise a risk
+SR24,review_overdue,Review was due 2026-11-15

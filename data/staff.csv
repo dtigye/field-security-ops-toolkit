@@ -1,0 +1,64 @@
+staff_id,name,role,office_id,driver_vetted,security_training_date
+ST001,Aminata Ibrahim,Programme Officer,OF1,,2026-09-11
+ST002,Musa Boateng,Programme Officer,OF2,,2026-02-21
+ST003,Fatou Kone,Programme Officer,OF3,,2025-08-15
+ST004,Ngozi Okafor,Programme Officer,OF4,,2025-12-27
+ST005,Tunde Eze,Programme Officer,OF5,,2025-10-05
+ST006,Aïssatou Adeyemi,Programme Officer,OF1,,2025-09-05
+ST007,Tunde Bello,Programme Officer,OF2,,2025-10-22
+ST008,Kwame Kone,Programme Officer,OF3,,2026-07-11
+ST009,Efua Sawadogo,Programme Officer,OF4,,2026-09-30
+ST010,Efua Bello,Programme Officer,OF5,,2025-09-18
+ST011,Zainab Adeyemi,Programme Officer,OF1,,2026-11-05
+ST012,Aminata Fall,Programme Officer,OF2,,2025-11-28
+ST013,Awa Traoré,Programme Officer,OF3,,2026-04-21
+ST014,Ousmane Diallo,Programme Officer,OF4,,2025-07-23
+ST015,Chidi Asante,Programme Officer,OF5,,2025-10-25
+ST016,Aminata Asante,Programme Officer,OF1,,2025-11-05
+ST017,Ngozi Sawadogo,Field Monitor,OF1,,2026-01-29
+ST018,Issa Diop,Field Monitor,OF2,,2026-06-16
+ST019,Musa Abubakar,Field Monitor,OF3,,2025-08-19
+ST020,Kwame Traoré,Field Monitor,OF4,,2026-06-05
+ST021,Issa Okafor,Field Monitor,OF5,,2026-05-08
+ST022,Salif Abubakar,Field Monitor,OF1,,2026-09-25
+ST023,Adama Boateng,Field Monitor,OF2,,2026-01-31
+ST024,Chidi Kone,Field Monitor,OF3,,2026-04-07
+ST025,Adama Diallo,Field Monitor,OF4,,2025-08-19
+ST026,Chidi Ouédraogo,Field Monitor,OF5,,2025-07-29
+ST027,Mariam Abubakar,Field Monitor,OF1,,2025-09-04
+ST028,Adama Ibrahim,Field Monitor,OF2,,2025-07-24
+ST029,Kwame Abubakar,Driver,OF1,Yes,2026-02-18
+ST030,Yaw Owusu,Driver,OF2,Yes,2026-07-19
+ST031,Chidi Boateng,Driver,OF3,No,2025-11-15
+ST032,Halima Okafor,Driver,OF4,Yes,2025-11-08
+ST033,Yaw Adeyemi,Driver,OF5,Yes,2026-03-15
+ST034,Fatou Boateng,Driver,OF1,Yes,2025-08-15
+ST035,Cheikh Bello,Driver,OF2,Yes,2025-12-25
+ST036,Adama Eze,Driver,OF3,Yes,2025-11-30
+ST037,Ngozi Diallo,Driver,OF4,Yes,2026-07-05
+ST038,Ibrahima Eze,Driver,OF5,Yes,2025-12-03
+ST039,Musa Ibrahim,Finance Officer,OF1,,2025-09-27
+ST040,Adama Diallo,Finance Officer,OF2,,2025-11-18
+ST041,Moussa Sawadogo,Finance Officer,OF3,,2026-04-03
+ST042,Awa Mensah,Finance Officer,OF4,,2025-09-11
+ST043,Yaw Kone,Finance Officer,OF5,,2026-10-25
+ST044,Chidi Adeyemi,Logistics Officer,OF1,,2026-03-21
+ST045,Moussa Ouédraogo,Logistics Officer,OF2,,2026-05-10
+ST046,Adama Bello,Logistics Officer,OF3,,2025-11-21
+ST047,Adama Okafor,Logistics Officer,OF4,,2026-02-22
+ST048,Zainab Owusu,Logistics Officer,OF5,,2026-01-29
+ST049,Ibrahima Kaboré,Security Focal Point,OF1,,2025-09-11
+ST050,Efua Bello,Security Focal Point,OF2,,2026-03-21
+ST051,Cheikh Ibrahim,Security Focal Point,OF3,,2025-11-23
+ST052,Issa Ndiaye,Security Focal Point,OF4,,2026-07-01
+ST053,Aïssatou Adeyemi,Office Manager,OF1,,2026-04-07
+ST054,Musa Ouédraogo,Office Manager,OF2,,2026-10-09
+ST055,Adama Traoré,Office Manager,OF3,,2025-08-05
+ST056,Moussa Okafor,Office Manager,OF4,,2026-09-22
+ST057,Issa Mensah,Office Manager,OF5,,2026-08-28
+ST058,Kwame Bello,Area Director,OF2,,2026-09-24
+ST059,Ngozi Asante,Area Director,OF4,,2026-01-17
+ST060,Moussa Sow,Area Director,OF5,,2026-01-02
+ST061,Halima Owusu,Area Director,OF1,,2026-09-10
+ST062,Ngozi Ouédraogo,Regional Director,OF1,,2025-10-22
+ST063,Musa Traoré,Regional Security Lead,OF1,,2025-12-03

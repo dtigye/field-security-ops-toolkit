@@ -1,0 +1,16 @@
+route_id,from_city,to_city,region,distance_km,typical_hours,route_rating,last_assessed
+R01,Akkra,Kumassi,Gulf Coast,250,5.0,Green,2026-10-02
+R02,Akkra,Tamalle,Gulf Coast,600,11.0,Amber,2026-09-14
+R03,Akkra,Lomme,Gulf Coast,200,4.0,Green,2026-10-20
+R04,Lomme,Kotonu,Gulf Coast,150,3.5,Amber,2026-08-30
+R05,Abuza,Kadunna,Central Savanna,190,3.0,Red,2026-11-03
+R06,Abuza,Joss,Central Savanna,300,5.0,Amber,2026-11-10
+R07,Abuza,Lokojja,Central Savanna,200,3.5,Amber,2026-10-28
+R08,Maidugari,Damaturra,Lake Chad Basin,135,2.5,Red,2026-11-10
+R09,Maidugari,Bamma,Lake Chad Basin,70,1.5,Red,2026-11-12
+R10,Dakkar,Thiess,Atlantic Coast,70,1.5,Green,2026-10-11
+R11,Dakkar,Saint-Lous,Atlantic Coast,265,4.5,Green,2026-07-19
+R12,Dakkar,Ziginchor,Atlantic Coast,450,8.0,Amber,2026-10-05
+R13,Wagadugu,Bobo-Diulasso,Sahel,360,5.5,Amber,2026-11-01
+R14,Wagadugu,Kayya,Sahel,100,2.0,Red,2026-11-10
+R15,Wagadugu,Fada N'Gurma,Sahel,220,4.0,Red,2026-11-10
