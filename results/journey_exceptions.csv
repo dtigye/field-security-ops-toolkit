@@ -1,0 +1,9 @@
+trip_id,check,reason
+TR004,checkin_not_escalated,Arrival check-in 35 min late: step 1 at 15 min not logged (call every number for the traveller and driver)
+TR113,partner_duty_of_care_incomplete,Partner visit went ahead with partner not briefed
+TR141,partner_duty_of_care_incomplete,Partner visit went ahead with no named contact at the partner
+TR152,checkin_not_escalated,Midway check-in 48 min late: step 2 at 30 min logged 14 min late
+TR163,checkin_not_escalated,Arrival check-in 75 min late: step 3 at 60 min not logged (declare an incident and activate the crisis plan)
+TR189,went_ahead_on_no_go,Travelled on a no-go: Red-rated route R05 with no approval from an Area or Regional Director
+TR207,went_ahead_on_no_go,"Travelled on a no-go: Arrives at 19:00, after 18:00"
+TR226,went_ahead_on_no_go,Travelled on a no-go: Driver ST031 is not on the vetted list

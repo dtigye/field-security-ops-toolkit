@@ -1,0 +1,23 @@
+trip_id,checkpoint,step,action,logged_at,logged_by
+TR001,Arrival,1,Call every number for the traveller and driver,2025-12-02 14:00,ST049
+TR001,Arrival,2,Alert the Regional Security Lead quietly,2025-12-02 14:16,ST049
+TR001,Arrival,3,Declare an incident and activate the crisis plan,2025-12-02 14:46,ST049
+TR004,Arrival,2,Alert the Regional Security Lead quietly,2025-12-04 13:46,ST049
+TR005,Arrival,1,Call every number for the traveller and driver,2025-12-05 10:48,ST049
+TR066,Arrival,1,Call every number for the traveller and driver,2026-03-05 11:03,ST050
+TR066,Arrival,2,Alert the Regional Security Lead quietly,2026-03-05 11:18,ST050
+TR101,Arrival,1,Call every number for the traveller and driver,2026-04-06 15:19,ST060
+TR123,Arrival,1,Call every number for the traveller and driver,2026-05-01 10:34,ST051
+TR126,Arrival,1,Call every number for the traveller and driver,2026-05-05 14:30,ST052
+TR151,Arrival,1,Call every number for the traveller and driver,2026-06-05 11:00,ST049
+TR151,Arrival,2,Alert the Regional Security Lead quietly,2026-06-05 11:15,ST049
+TR152,Midway,1,Call every number for the traveller and driver,2026-06-05 10:46,ST052
+TR152,Midway,2,Alert the Regional Security Lead quietly,2026-06-05 11:14,ST052
+TR160,Arrival,1,Call every number for the traveller and driver,2026-06-12 17:47,ST049
+TR163,Arrival,1,Call every number for the traveller and driver,2026-06-18 16:31,ST052
+TR163,Arrival,2,Alert the Regional Security Lead quietly,2026-06-18 16:45,ST052
+TR259,Arrival,1,Call every number for the traveller and driver,2026-09-30 13:30,ST049
+TR259,Arrival,2,Alert the Regional Security Lead quietly,2026-09-30 13:49,ST049
+TR271,Arrival,1,Call every number for the traveller and driver,2026-10-27 11:47,ST050
+TR272,Arrival,1,Call every number for the traveller and driver,2026-10-29 18:18,ST049
+TR285,Arrival,1,Call every number for the traveller and driver,2026-11-11 13:33,ST049

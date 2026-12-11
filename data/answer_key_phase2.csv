@@ -1,0 +1,9 @@
+trip_id,check
+TR004,checkin_not_escalated
+TR113,partner_duty_of_care_incomplete
+TR141,partner_duty_of_care_incomplete
+TR152,checkin_not_escalated
+TR163,checkin_not_escalated
+TR189,went_ahead_on_no_go
+TR207,went_ahead_on_no_go
+TR226,went_ahead_on_no_go

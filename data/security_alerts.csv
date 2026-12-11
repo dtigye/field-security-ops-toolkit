@@ -1,0 +1,36 @@
+alert_id,when,region,route_id,kind,note
+AL001,2025-12-04 13:45,Sahel,R13,Incident on route,Armed robbery reported at an illegal roadblock
+AL002,2025-12-11 17:45,Central Savanna,R05,Incident on route,Bridge damaged by flooding
+AL003,2026-01-09 19:15,Sahel,R15,Incident on route,Armed robbery reported at an illegal roadblock
+AL004,2026-02-12 00:00,Central Savanna,,Election day,Polling day: movement limited
+AL005,2026-02-13 00:00,Central Savanna,,Curfew,Curfew declared by local authorities
+AL006,2026-02-26 19:45,Sahel,R14,Incident on route,Armed robbery reported at an illegal roadblock
+AL007,2026-03-26 16:00,Central Savanna,R07,Incident on route,Clash between armed groups reported near the road
+AL008,2026-04-07 17:00,Central Savanna,R07,Incident on route,Carjacking of a private vehicle reported
+AL009,2026-04-14 14:15,Lake Chad Basin,R09,Incident on route,Carjacking of a private vehicle reported
+AL010,2026-04-22 00:00,Sahel,,Curfew,Curfew declared by local authorities
+AL011,2026-04-23 00:00,Sahel,,Curfew,Curfew declared by local authorities
+AL012,2026-04-28 09:45,Lake Chad Basin,R08,Incident on route,Armed robbery reported at an illegal roadblock
+AL013,2026-05-06 11:45,Lake Chad Basin,R08,Incident on route,Clash between armed groups reported near the road
+AL014,2026-05-13 10:00,Lake Chad Basin,R09,Incident on route,Armed robbery reported at an illegal roadblock
+AL015,2026-05-13 19:45,Sahel,R15,Incident on route,Bridge damaged by flooding
+AL016,2026-05-28 00:00,Gulf Coast,,Election day,Polling day: movement limited
+AL017,2026-05-29 14:45,Gulf Coast,R03,Incident on route,Bridge damaged by flooding
+AL018,2026-06-16 14:15,Lake Chad Basin,R09,Incident on route,Road blocked by a protest
+AL019,2026-06-26 08:15,Gulf Coast,R01,Incident on route,Armed robbery reported at an illegal roadblock
+AL020,2026-07-09 00:00,Lake Chad Basin,,Curfew,Curfew declared by local authorities
+AL021,2026-07-10 00:00,Lake Chad Basin,,Curfew,Curfew declared by local authorities
+AL022,2026-07-28 10:45,Atlantic Coast,R12,Incident on route,Clash between armed groups reported near the road
+AL023,2026-07-30 18:15,Lake Chad Basin,R08,Incident on route,Carjacking of a private vehicle reported
+AL024,2026-08-12 14:00,Central Savanna,R06,Incident on route,Bridge damaged by flooding
+AL025,2026-08-18 00:00,Atlantic Coast,,Election day,Polling day: movement limited
+AL026,2026-08-26 11:15,Gulf Coast,R02,Incident on route,Carjacking of a private vehicle reported
+AL027,2026-09-03 00:00,Sahel,,Curfew,Curfew declared by local authorities
+AL028,2026-10-12 00:00,Central Savanna,,Curfew,Curfew declared by local authorities
+AL029,2026-10-13 18:30,Atlantic Coast,R11,Incident on route,Clash between armed groups reported near the road
+AL030,2026-10-27 14:15,Lake Chad Basin,R09,Incident on route,Armed robbery reported at an illegal roadblock
+AL031,2026-10-30 07:45,Atlantic Coast,R12,Incident on route,Clash between armed groups reported near the road
+AL032,2026-11-02 12:15,Atlantic Coast,R12,Incident on route,Armed robbery reported at an illegal roadblock
+AL033,2026-11-05 00:00,Lake Chad Basin,,Election day,Polling day: movement limited
+AL034,2026-11-05 15:15,Gulf Coast,R01,Incident on route,Carjacking of a private vehicle reported
+AL035,2026-11-16 16:15,Gulf Coast,R02,Incident on route,Carjacking of a private vehicle reported
